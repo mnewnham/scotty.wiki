@@ -1,6 +1,6 @@
 These are my notes so far:
 
-So I've basically got it working so far as I remember it back in 1996, which is the last time I used it and I wrote 'Getting started with Tkined'. 
+So I've basically got it working so far as I remember it back in 1996, which is the last time I used it and I wrote [[Getting started with Tkined]]. 
 
 Platform:
 Debian 7.8 64 Bit running in an Oracle Virtualbox VM
