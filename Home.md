@@ -6,7 +6,7 @@ Debian 7.8 64 Bit running in an Oracle Virtualbox VM.
 
 # Additional Software 
 ## ActiveState ActiveTcl 8.6. 
-The software is written in a language called Tcl/Tk, which is pretty obscure these days. Fortunately [ActiveState[http://activestate.com]] is the maintainer of the package, and it installs and runs flawlessly on Debian.
+The software is written in a language called Tcl/Tk, which is pretty obscure these days. Fortunately [ActiveState](http://activestate.com/activetcl) is the maintainer of the package, and it installs and runs flawlessly on Debian.
 
 apt-get install libX11-dev
 
