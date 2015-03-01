@@ -1,11 +1,14 @@
-These are my notes so far:
+# Getting the software going again after 20 years
+This was the software I used on a day-to-day basis for managing my corporate network back in 1995. It was the first open source project I contributed to, writing the user guide [[Getting started with Tkined]] and now I need a simple, easy to manage visual network management tool again. It only took about 4 hours of digging around the internet to get to this point where I can start testing the underlying network management tools. The greatest feature of this software is the ability to do pretty sophisticated device monitoring using tools like SNMP with ease.
 
-So I've basically got it working so far as I remember it back in 1996, which is the last time I used it and I wrote [[Getting started with Tkined]]. 
+# Platform
+Debian 7.8 64 Bit running in an Oracle Virtualbox VM. 
 
-Platform:
-Debian 7.8 64 Bit running in an Oracle Virtualbox VM
+# Additional Software 
 ActiveState ActiveTcl 8.6
 apt-get install libX11-dev
+
+The software needs to b built from source, so you need to be comfortable with configure and make.
 
 ln -s /opt/Activestate-8.6/lib/libtcl8.6.so /lib/libtcl8.6.so
 ln -s /opt/Activestate-8.6/lib/libtk8.6.so /lib/libtk8.6.so
