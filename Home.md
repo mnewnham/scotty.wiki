@@ -13,9 +13,11 @@ apt-get install libX11-dev
 
 The software needs to be built from source, so you need to be comfortable with configure and make. The full set of development tools, gcc make etc needs to be installed. after downloading the source tree, go to the unix directory and run:
 
-./configure
-make
-make install
+`./configure`
+
+`make`
+
+`make install`
 
 # Installation Notes
 Right now, the installation doesn't complete cleanly, because of some path issues.
