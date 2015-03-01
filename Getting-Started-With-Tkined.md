@@ -3,13 +3,10 @@
 * The graphical interface makes a lot of use 3 button mouse functionality. A mouse with a scroll wheel that has click functionality supports middle mouse functions.
 * The graphical interface looks very dated.
 * Printing within the application only supports postscript printers
- 
-<A NAME="index">
+* Some of the tools supported (who remembers fingerd and X25?) are obsolete. 
+* When this guide was written, a 64K line was high speed broadband so the document is pretty much plain text. 
 
-## Index
-</A>
 
-* * *
 
 ## 
 [![Index](icons/index.xbm)](#index)
