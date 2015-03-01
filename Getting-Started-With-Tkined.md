@@ -1,16 +1,9 @@
-<HTML>
-<HEAD>
-<TITLE>Getting started with Tkined</TITLE>
-</HEAD>
-<BODY>
-<P ALIGN=CENTER>
-
-# 
-![TKINED LOGO](icons/tkined.xbm)
-Getting started with Tkined
-
-* * *
-
+### 20 year update
+* The graphics format [XBM](http://en.wikipedia.org/wiki/X_BitMap) is pretty unusual, and very few tools these days can create them. Most browsers have dropped support for displaying them
+* The graphical interface makes a lot of use 3 button mouse functionality. A mouse with a scroll wheel that has click functionality supports middle mouse functions.
+* The graphical interface looks very dated.
+* Printing within the application only supports postscript printers
+ 
 <A NAME="index">
 
 ## Index
