@@ -9,7 +9,7 @@ Debian 7.8 64 Bit Linux running in an Oracle Virtualbox VM. There was a version 
 The software is written in a language called Tcl/Tk, which is pretty obscure these days. Fortunately [ActiveState](http://activestate.com/activetcl) is the maintainer of the package, and it installs and runs flawlessly on Debian.
 
 ##  X11 Libraries
-apt-get install libX11-dev
+`apt-get install libX11-dev`
 
 The software needs to be built from source, so you need to be comfortable with configure and make. The full set of development tools, gcc make etc needs to be installed. after downloading the source tree, go to the unix directory and run:
 
@@ -23,13 +23,16 @@ The software needs to be built from source, so you need to be comfortable with c
 Right now, the installation doesn't complete cleanly, because of some path issues.
 
 
-ln -s /opt/Activestate-8.6/lib/libtcl8.6.so /lib/libtcl8.6.so
-ln -s /opt/Activestate-8.6/lib/libtk8.6.so /lib/libtk8.6.so
+`ln -s /opt/Activestate-8.6/lib/libtcl8.6.so /lib/libtcl8.6.so`
 
-cp -r /usr/local/lib/scotty* /opt/Activestate-8.6/lib
-cp -r /usr/local/lib/tnm*    /opt/Activestate-8.6/lib
-cp -r /usr/local/lib/tkined* /opt/Activestate-8.6/lib
+`ln -s /opt/Activestate-8.6/lib/libtk8.6.so /lib/libtk8.6.so`
 
-added export TCLLIBPATH=/opt/Activestate-8.6/lib to .bashrc
+`cp -r /usr/local/lib/scotty* /opt/Activestate-8.6/lib`
+
+`cp -r /usr/local/lib/tnm*    /opt/Activestate-8.6/lib`
+
+`cp -r /usr/local/lib/tkined* /opt/Activestate-8.6/lib`
+
+`added export TCLLIBPATH=/opt/Activestate-8.6/lib to .bashrc`
 
 made sure the 'scotty' could be found in the path when executed as root
