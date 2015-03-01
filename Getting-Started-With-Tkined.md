@@ -1,5 +1,5 @@
 ### 20 year update
-* The graphics format [XBM](http://en.wikipedia.org/wiki/X_BitMap) is pretty unusual, and very few tools these days can create them. Most browsers have dropped support for displaying them
+* The graphics format [XBM](http://en.wikipedia.org/wiki/X_BitMap) is pretty unusual, and very few tools these days can create them. Most browsers have dropped support for displaying them. A good free tool for handling them is [XnView](http://www.xnview.com]
 * The graphical interface makes a lot of use 3 button mouse functionality. A mouse with a scroll wheel that has click functionality supports middle mouse functions.
 * The graphical interface looks very dated.
 * Printing within the application only supports postscript printers
