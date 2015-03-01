@@ -5,10 +5,12 @@ This was the software I used on a day-to-day basis for managing my corporate net
 Debian 7.8 64 Bit running in an Oracle Virtualbox VM. 
 
 # Additional Software 
-ActiveState ActiveTcl 8.6
+## ActiveState ActiveTcl 8.6. 
+The software is written in a language called Tcl/Tk, which is pretty obscure these days. Fortunately [ActiveState[http://activestate.com]] is the maintainer of the package, and it installs and runs flawlessly on Debian.
+
 apt-get install libX11-dev
 
-The software needs to b built from source, so you need to be comfortable with configure and make.
+The software needs to be built from source, so you need to be comfortable with configure and make.
 
 ln -s /opt/Activestate-8.6/lib/libtcl8.6.so /lib/libtcl8.6.so
 ln -s /opt/Activestate-8.6/lib/libtk8.6.so /lib/libtk8.6.so
@@ -17,6 +19,8 @@ ln -s /opt/Activestate-8.6/lib/libtk8.6.so /lib/libtk8.6.so
 make
 make install
 
+# Installation Notes
+Right now, the installation doesn't complete cleanly, because of some path issues.
 cp -r /usr/local/lib/scotty* /opt/Activestate-8.6/lib
 cp -r /usr/local/lib/tnm*    /opt/Activestate-8.6/lib
 cp -r /usr/local/lib/tkined* /opt/Activestate-8.6/lib
